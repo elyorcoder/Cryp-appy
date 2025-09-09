@@ -1,0 +1,707 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.wrapper_nav{
+    width: 100%;
+    background-color: #0C0D2E;
+}
+header{
+    margin: auto;
+height: 720px;
+width: 1440px;
+background: #010225;
+border-radius: 0px;
+}
+.btn_div{
+    display: flex;
+}
+.second{
+    margin: auto;
+    width: 1440px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    align-items: center;
+}
+.textlar{
+    width: 288px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 30px;
+/* or 176% */
+
+color: #FFFFFF;
+}
+.kich{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+
+color: #FFFFFF;
+
+
+}
+.kina{
+    margin-top: 5px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height, or 114% */
+
+color: #FFFFFF;
+
+
+}
+.display{
+    display: flex;
+    gap: 20px;
+}
+.third{
+    width: 1440px;
+    margin:100px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.wrapper_header{
+    width: 100%;
+    background-color: #010225;
+}
+.wrapper_main{
+    width: 100%;
+    background-color: #0C0D2E;
+}
+.wrapper_giga{
+    width: 100%;
+    background-color: #010225;
+}
+nav{
+    padding-top: 20px;
+    width: 1440px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #0C0D2E;
+    margin: auto;
+}
+.diver{
+    width: 1440px;
+    margin: auto;
+}
+.head{
+    margin: 20px;
+    margin-bottom: 30px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 54px;
+/* or 135% */
+text-align: center;
+
+color: #FFFFFF;
+}
+.div_button{
+    width: 40px;
+    height: 20px;
+    border-radius: 10px;
+    border: 2px solid rgb(18, 29, 122);
+    background:linear-gradient(90deg, white 0% 33%,#0C0D2E 33% 100%);
+}
+.div_button:hover{
+    background:linear-gradient(90deg,#0C0D2E 0% 67%,rgb(0, 255, 0) 67% 100%);
+}
+.pe{
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 16px;
+/* identical to box height, or 114% */
+
+color: #159BE8;
+
+
+}
+.ura{
+    margin-left: 560px;
+    display: flex;
+    gap: 20px;
+}
+.pa{
+    margin-top: 200px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+text-align: center;
+text-transform: uppercase;
+
+color: #159BE8;
+}
+.nav{
+    display: flex;
+    gap: 50px;
+}
+ul{
+    display: flex;
+    gap: 50px;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 600;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+
+color: #FFFFFF;
+}
+.btn{
+box-sizing: border-box;
+
+height: 48px;
+width: 164px;
+border: 2px solid #FFFFFF;
+border-radius: 100px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 16px;
+color: #FFFFFF;
+background-color: #010225;
+transition:none;
+}
+a:hover{
+color: #189CE8;
+}
+.btn:hover{
+background: #159BE8;
+border: 2px solid #159BE8;
+border-radius: 100px;
+
+}
+h2{
+height: 228px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 64px;
+line-height: 76px;
+/* or 119% */
+
+color: #FFFFFF;
+}
+.intro{
+    display: flex;
+    justify-content: space-around;
+}
+.p{
+
+height: 60px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 30px;
+
+color: #FFFFFF;
+}
+.footer_wrapper{
+    width: 100%;
+    background-color: #0C0D2E;
+}
+.footer{
+    text-align: center;
+    width: 1440px;
+margin: auto;
+height: 583px;
+background: #0C0D2E;
+border-radius: 0px;
+
+}
+.divasper{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.s{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 42px;
+/* identical to box height, or 140% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.oxirgi{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.input{
+    width: 400px;
+    height: 48px;
+    background-color: #010225;
+    border: 2px solid #161855;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+}
+.enter{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 36px;
+/* identical to box height, or 150% */
+text-align: center;
+
+color: #FFFFFF;
+
+}
+.facebook:hover{
+    background-image: url(./facebook\ \(2\).png);
+}
+.twitter:hover{
+    background-image: url(./twitter\ \(3\).png);
+}
+.instagram:hover{
+    background-image: url(./instagram\ \(2\).png);
+}
+main{
+    margin: auto;
+    width: 1440px;
+background: #0C0D2E;
+border-radius: 0px;
+text-align: center;
+}
+.h3{
+    margin-top: 250px;
+height: 54px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 54px;
+/* identical to box height, or 135% */
+
+color: #FFFFFF;
+
+
+}
+.paragraf{
+
+height: 120px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+/* or 167% */
+
+color: #FFFFFF;
+
+
+}
+.super{
+    display: flex;
+    justify-content: space-evenly;
+}
+.par{
+
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 20px;
+/* identical to box height, or 100% */
+
+
+color: #FFFFFF;
+}
+.min{
+
+height: 48px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 24px;
+color: #FFFFFF;
+}
+.h4{
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+
+color: #159BE8;
+}
+.hi_wrapper{
+    width: 1440px;
+    height: 200px;
+}
+.papa{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 20px;
+/* identical to box height, or 125% */
+
+color: #FFFFFF;
+
+
+}
+.konets{
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+/* identical to box height, or 135% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.gospoda{
+    margin:30px auto;
+width: 699px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 30px;
+/* or 167% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.device{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.pochti{
+    background-color: #0C0D2E;
+}
+.c{
+    background-color: #159BE8;
+    border-color: #159BE8;
+    margin-right: 20px;
+}
+.poch{
+    width: 1px;
+    height: 1px;
+}
+.ph{
+    width: 1px;
+    height: 1px;
+    margin-left: 770px;
+    margin-top: 47px;
+}
+.c:hover{
+    box-sizing: border-box;
+
+height: 48px;
+width: 164px;
+border: 2px solid #FFFFFF;
+border-radius: 100px;
+color: #FFFFFF;
+background-color: #010225;
+transition:none;
+}
+.pochti{
+    margin: auto;
+    width: 1267px;
+height: 512px;
+background: #0C0D2E;
+border-radius: 8px;
+
+}
+.device1{
+width: 389px;
+height: 439px;
+background: linear-gradient(180deg,#159BE8 0% 1%,#0C0D2E 1% 100%);
+}
+.device2{
+width: 389px;
+height: 439px;
+background: linear-gradient(180deg,#F95B74 0% 1%,#0C0D2E 1% 100%);
+}
+.device3{
+width: 389px;
+height: 439px;
+background: linear-gradient(180deg,#7C44E2 0% 1%,#0C0D2E 1% 100%);
+}
+.pushka{
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 30px;
+line-height: 42px;
+/* identical to box height, or 140% */
+
+color: #FFFFFF;
+
+
+}
+.dengi{
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 56px;
+/* identical to box height, or 140% */
+
+color: #FFFFFF;
+
+
+}
+.mpushka{
+margin: auto;
+width: 320px;
+height: 66px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* or 138% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.hi{
+    margin-top: 50px;
+    height: 300px;
+    margin-right: 800px;
+}
+.povtor{
+    margin: auto;
+    width: 1440px;
+    text-align: center;
+}
+.txt{
+    margin: auto;
+    width: 699px;
+}
+h5{
+height: 108px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 54px;
+/* or 135% */
+text-align: center;
+
+color: #FFFFFF;
+
+
+}
+.section_p{
+height: 60px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 30px;
+/* or 250% */
+text-align: center;
+
+color: #FFFFFF;
+}
+.section2{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.block{
+    margin-left: 300px;
+}
+.pov{
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 20px;
+/* identical to box height, or 100% */
+text-align: right;
+
+color: #FFFFFF;
+
+
+}
+.mpov{
+height: 72px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: right;
+
+color: #FFFFFF;
+
+
+}
+.bok{
+    margin-right: 300px;
+}
+.pov2{
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 20px;
+/* identical to box height, or 100% */
+text-align: left;
+
+color: #FFFFFF;
+
+
+}
+.mpov2{
+height: 72px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+/* or 150% */
+text-align: left;
+
+color: #FFFFFF;
+
+
+}
+.giga{
+    margin: auto;
+width: 1440px;
+background: #010225;
+border-radius: 0px;
+}
+.pepega{
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 20px;
+/* identical to box height, or 111% */
+text-transform: uppercase;
+
+color: #159BE8;
+}
+.he{
+height: 108px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 54px;
+/* or 135% */
+
+color: #FFFFFF;
+}
+.pig{
+height: 60px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 30px;
+/* or 250% */
+
+color: #FFFFFF;
+}
+.mdiv{
+    display: flex;
+    gap: 50px;
+}
+.z{
+height: 20px;
+
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 20px;
+/* identical to box height, or 100% */
+
+color: #FFFFFF;
+}
+.zae{
+height: 48px;
+font-family: 'League Spartan';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 24px;
+/* or 218% */
+
+color: #FFFFFF;
+}
+.mgiga{
+    display: flex;
+    justify-content: space-around;
+}
